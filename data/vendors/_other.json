@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:11:47+00:00",
+  "generated_at": "2026-11-29T19:09:47+00:00",
   "vendor": "_other",
   "count": 981,
   "items": [
@@ -32387,7 +32387,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00228,
+      "probability_score": 0.00256,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -44165,7 +44165,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.78945,
+      "probability_score": 0.79552,
       "kev": {
         "cveID": "CVE-2026-16232",
         "vendorProject": "Check Point",
@@ -47514,7 +47514,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06421,
+      "probability_score": 0.09197,
       "kev": {
         "cveID": "CVE-2025-11371",
         "vendorProject": "Gladinet",
@@ -49992,7 +49992,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13726,
+      "probability_score": 0.14665,
       "kev": {
         "cveID": "CVE-2025-52691",
         "vendorProject": "SmarterTools",
@@ -50557,7 +50557,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.46717,
+      "probability_score": 0.48167,
       "kev": {
         "cveID": "CVE-2025-57819",
         "vendorProject": "Sangoma",
@@ -56781,7 +56781,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.07309,
+      "probability_score": 0.12422,
       "kev": {
         "cveID": "CVE-2026-133323",
         "vendorProject": "Mitel",
@@ -57482,7 +57482,7 @@
         "vendor:f"
       ],
       "active_threat": false,
-      "probability_score": 0.00586,
+      "probability_score": 0.00658,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -57525,7 +57525,7 @@
         "vendor:f"
       ],
       "active_threat": false,
-      "probability_score": 0.00483,
+      "probability_score": 0.00528,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -57568,7 +57568,7 @@
         "vendor:f"
       ],
       "active_threat": false,
-      "probability_score": 0.00463,
+      "probability_score": 0.00507,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -57611,7 +57611,7 @@
         "vendor:f"
       ],
       "active_threat": false,
-      "probability_score": 0.0057,
+      "probability_score": 0.00624,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
