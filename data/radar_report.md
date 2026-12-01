@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-01T00:12:39+00:00`
+Generated: `2026-12-01T01:50:37+00:00`
 
 ## Executive Summary
 
@@ -38,9 +38,9 @@ Top critical items:
 
 ## Summary
 
-- Total items: **24170**
-- Watchlist hits: **23612**
-- CISA KEVs: **888**
+- Total items: **24176**
+- Watchlist hits: **23616**
+- CISA KEVs: **890**
 - Exploit Intel (PoC): **965**
 - Exploit Intel + Watchlist (CRITICAL): **409**
 
