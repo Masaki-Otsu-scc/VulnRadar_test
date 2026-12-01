@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T06:08:51+00:00",
-  "total_count": 24176,
+  "generated_at": "2026-12-01T08:52:55+00:00",
+  "total_count": 24382,
   "vendor_count": 11,
   "vendors": {
     "_other": {
@@ -9,7 +9,7 @@
     },
     "apache_software_foundation": {
       "file": "vendors/apache_software_foundation.json",
-      "count": 1542
+      "count": 1546
     },
     "apple": {
       "file": "vendors/apple.json",
@@ -21,7 +21,7 @@
     },
     "google": {
       "file": "vendors/google.json",
-      "count": 4209
+      "count": 4210
     },
     "google_cloud": {
       "file": "vendors/google_cloud.json",
@@ -33,7 +33,7 @@
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 7648
+      "count": 7849
     },
     "microsoft": {
       "file": "vendors/microsoft.json",

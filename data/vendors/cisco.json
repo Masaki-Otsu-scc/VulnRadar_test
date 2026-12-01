@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:08:51+00:00",
+  "generated_at": "2026-12-01T08:52:55+00:00",
   "vendor": "cisco",
   "count": 600,
   "items": [
@@ -374223,7 +374223,7 @@
         "cwe_ids": [
           "CWE-22"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 1
       }
     },
