@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:12:18+00:00",
+  "generated_at": "2026-12-02T15:37:50+00:00",
   "vendor": "_other",
   "count": 986,
   "items": [
@@ -5342,7 +5342,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.46828,
+      "probability_score": 0.46,
       "kev": {
         "cveID": "CVE-2023-49105",
         "vendorProject": "ownCloud",
@@ -7918,7 +7918,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.2636,
+      "probability_score": 0.28048,
       "kev": {
         "cveID": "CVE-2026-94127",
         "vendorProject": "F5",
@@ -15444,7 +15444,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.80088,
+      "probability_score": 0.84461,
       "kev": {
         "cveID": "CVE-2025-54253",
         "vendorProject": "Adobe",
@@ -18053,7 +18053,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.88111,
+      "probability_score": 0.88121,
       "kev": {
         "cveID": "CVE-2022-27593",
         "vendorProject": "QNAP",
@@ -20502,7 +20502,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.54724,
+      "probability_score": 0.62453,
       "kev": {
         "cveID": "CVE-2025-58034",
         "vendorProject": "Fortinet",
@@ -36482,7 +36482,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.84289,
+      "probability_score": 0.85283,
       "kev": {
         "cveID": "CVE-2026-81578",
         "vendorProject": "PaperCut",
@@ -36545,7 +36545,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.60891,
+      "probability_score": 0.63047,
       "kev": {
         "cveID": "CVE-2026-82078",
         "vendorProject": "PaperCut",
@@ -39103,7 +39103,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01752,
+      "probability_score": 0.01822,
       "kev": {
         "cveID": "CVE-2026-103406",
         "vendorProject": "Hewlett Packard Enterprise (HPE)",
@@ -43316,7 +43316,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.931,
+      "probability_score": 0.93852,
       "kev": {
         "cveID": "CVE-2026-1731",
         "vendorProject": "BeyondTrust",
@@ -43930,7 +43930,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.05981,
+      "probability_score": 0.06452,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
@@ -45002,12 +45002,12 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.2124,
+      "probability_score": 0.22743,
       "kev": {
         "cveID": "CVE-2026-120705",
         "vendorProject": "OSGeo",
@@ -45059,7 +45059,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -51439,7 +51439,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.33262,
+      "probability_score": 0.74238,
       "kev": {
         "cveID": "CVE-2026-19490",
         "vendorProject": "Citrix",
@@ -55564,7 +55564,7 @@
         "vendor:eclipse foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00761,
+      "probability_score": 0.00905,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -55875,7 +55875,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.08054,
+      "probability_score": 0.57072,
       "kev": {
         "cveID": "CVE-2026-119977",
         "vendorProject": "WordPress",
@@ -56001,7 +56001,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01119,
+      "probability_score": 0.00857,
       "kev": {
         "cveID": "CVE-2026-125160",
         "vendorProject": "TYPO3",
@@ -57251,7 +57251,7 @@
         "vendor:alpine linux"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00726
     },
     {
       "cve_id": "CVE-2026-17600",
@@ -59150,7 +59150,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.69235,
+      "probability_score": 0.88319,
       "kev": {
         "cveID": "CVE-2026-34909",
         "vendorProject": "Ubiquiti",
