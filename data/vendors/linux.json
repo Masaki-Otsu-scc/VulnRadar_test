@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:50:12+00:00",
+  "generated_at": "2026-12-02T04:12:18+00:00",
   "vendor": "linux",
   "count": 7849,
   "items": [
@@ -31545,6 +31545,12 @@
           "product": "linux",
           "versions": [
             {
+              "version": "d802672c7f00963613f289579073ac519f0d306c",
+              "lessThan": "cf62534bedc66dfa298a074819b87fa1175175b9",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
               "version": "ec2a29593c83ed71a7f16e3243941ebfcf75fdf6",
               "lessThan": "09cb6663618a74fe5572a4931ecbf098832e79ec",
               "status": "affected",
@@ -31574,24 +31580,19 @@
               "versionType": "git"
             },
             {
-              "version": "d802672c7f00963613f289579073ac519f0d306c",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
               "version": "214aa69cac91a723239118bbbfe77d5654ddff6b",
               "status": "affected",
               "versionType": "git"
             },
             {
-              "version": "5.4.110",
-              "lessThan": "5.5",
+              "version": "5.10.26",
+              "lessThan": "5.10.276",
               "status": "affected",
               "versionType": "semver"
             },
             {
-              "version": "5.10.26",
-              "lessThan": "5.11",
+              "version": "5.4.110",
+              "lessThan": "5.5",
               "status": "affected",
               "versionType": "semver"
             },
@@ -31614,6 +31615,12 @@
             {
               "version": "0",
               "lessThan": "5.12",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.10.276",
+              "lessThanOrEqual": "5.10.*",
               "status": "unaffected",
               "versionType": "semver"
             },
@@ -331961,6 +331968,18 @@
           "versions": [
             {
               "version": "0184165b2f42c4b032da9dd11546bfbaeb5afd4e",
+              "lessThan": "f1ea5e4370ee98a48cdb0bcdd8ad6f9313adc202",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "0184165b2f42c4b032da9dd11546bfbaeb5afd4e",
+              "lessThan": "f63020862a86afe51ba34ddad3b87cde1a0c128c",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "0184165b2f42c4b032da9dd11546bfbaeb5afd4e",
               "lessThan": "5d45f5c51e676e3bcbfe49249499621d571287d4",
               "status": "affected",
               "versionType": "git"
@@ -332002,6 +332021,18 @@
             {
               "version": "0",
               "lessThan": "4.9",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.10.276",
+              "lessThanOrEqual": "5.10.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.15.227",
+              "lessThanOrEqual": "5.15.*",
               "status": "unaffected",
               "versionType": "semver"
             },
@@ -347702,6 +347733,18 @@
           "versions": [
             {
               "version": "4f7f46d32c9875004fae1d57ae3c02cc2e6cd6a3",
+              "lessThan": "4beb02b7abd78af8c5aee9dd32722ccb1c3011e3",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "4f7f46d32c9875004fae1d57ae3c02cc2e6cd6a3",
+              "lessThan": "c8c895a4b74f74b1041879a1305b1bcf2941ef43",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "4f7f46d32c9875004fae1d57ae3c02cc2e6cd6a3",
               "lessThan": "451c72f5e7cf5d339a6410a635cee0825687c3dc",
               "status": "affected",
               "versionType": "git"
@@ -347749,6 +347792,18 @@
             {
               "version": "0",
               "lessThan": "3.9",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.10.276",
+              "lessThanOrEqual": "5.10.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.15.227",
+              "lessThanOrEqual": "5.15.*",
               "status": "unaffected",
               "versionType": "semver"
             },
@@ -516213,6 +516268,18 @@
           "versions": [
             {
               "version": "315054f023d28ee64f308adf8b5737831541776b",
+              "lessThan": "fb3356d72151b554e2b4bc92b368d4c648cce5d9",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "315054f023d28ee64f308adf8b5737831541776b",
+              "lessThan": "101ddb1c8f4b0a196e5cbbf51edf4bb328838868",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "315054f023d28ee64f308adf8b5737831541776b",
               "lessThan": "c66545e83a802c3851d9be27a41c0479dd29ff0c",
               "status": "affected",
               "versionType": "git"
@@ -516260,6 +516327,18 @@
             {
               "version": "0",
               "lessThan": "2.6.22",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.10.276",
+              "lessThanOrEqual": "5.10.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.15.227",
+              "lessThanOrEqual": "5.15.*",
               "status": "unaffected",
               "versionType": "semver"
             },
@@ -734388,6 +734467,24 @@
           "product": "linux",
           "versions": [
             {
+              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
+              "lessThan": "b06b4fc2138ded8ee0b3dc602991ff6dbb10dd0a",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
+              "lessThan": "6626fb859f4c4772f2f59751d23937716e03f98f",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
+              "lessThan": "7ffa8f3d30236e0ab897c30bdb01224ff1fe1c89",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
               "version": "1e9ea7e04472d4e5e12e58c881eaacfb3e49b669",
               "lessThan": "bfe835e535fe0aa5767fdd8116f62e835ba50b55",
               "status": "affected",
@@ -734406,11 +734503,33 @@
           "product": "linux",
           "versions": [
             {
+              "version": "2.6.12",
+              "status": "affected"
+            },
+            {
               "version": "7.1",
               "status": "affected"
             },
             {
               "version": "0",
+              "lessThan": "2.6.12",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.1.191",
+              "lessThanOrEqual": "6.1.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.6.160",
+              "lessThanOrEqual": "6.6.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.9",
               "lessThan": "7.1",
               "status": "unaffected",
               "versionType": "semver"
@@ -834656,21 +834775,33 @@
           "versions": [
             {
               "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "6e844d4b82434a781b80d02145fd1b17cf90e3c3",
+              "lessThan": "b06b4fc2138ded8ee0b3dc602991ff6dbb10dd0a",
               "status": "affected",
               "versionType": "git"
             },
             {
               "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "fea9e4488f384c0ef1c0e3d96b565127c1b98447",
+              "lessThan": "6626fb859f4c4772f2f59751d23937716e03f98f",
               "status": "affected",
               "versionType": "git"
             },
             {
-              "version": "0",
-              "lessThan": "7.2.4",
+              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
+              "lessThan": "7ffa8f3d30236e0ab897c30bdb01224ff1fe1c89",
               "status": "affected",
-              "versionType": "semver"
+              "versionType": "git"
+            },
+            {
+              "version": "1e9ea7e04472d4e5e12e58c881eaacfb3e49b669",
+              "lessThan": "6e844d4b82434a781b80d02145fd1b17cf90e3c3",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "1e9ea7e04472d4e5e12e58c881eaacfb3e49b669",
+              "lessThan": "fea9e4488f384c0ef1c0e3d96b565127c1b98447",
+              "status": "affected",
+              "versionType": "git"
             }
           ]
         },
@@ -834678,6 +834809,38 @@
           "vendor": "linux",
           "product": "linux",
           "versions": [
+            {
+              "version": "2.6.12",
+              "status": "affected"
+            },
+            {
+              "version": "7.1",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "2.6.12",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.1.191",
+              "lessThanOrEqual": "6.1.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.6.160",
+              "lessThanOrEqual": "6.6.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.9",
+              "lessThan": "7.1",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
             {
               "version": "7.2.4",
               "lessThanOrEqual": "7.2.*",
@@ -834727,21 +834890,33 @@
           "versions": [
             {
               "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "cd7b3dc7557faadeea626034e3bac68a449851ef",
+              "lessThan": "b06b4fc2138ded8ee0b3dc602991ff6dbb10dd0a",
               "status": "affected",
               "versionType": "git"
             },
             {
               "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "a83e82b0ec3ae523028e24813f23f18b43e8fc1c",
+              "lessThan": "6626fb859f4c4772f2f59751d23937716e03f98f",
               "status": "affected",
               "versionType": "git"
             },
             {
-              "version": "0",
-              "lessThan": "7.2.4",
+              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
+              "lessThan": "7ffa8f3d30236e0ab897c30bdb01224ff1fe1c89",
               "status": "affected",
-              "versionType": "semver"
+              "versionType": "git"
+            },
+            {
+              "version": "1e9ea7e04472d4e5e12e58c881eaacfb3e49b669",
+              "lessThan": "cd7b3dc7557faadeea626034e3bac68a449851ef",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "1e9ea7e04472d4e5e12e58c881eaacfb3e49b669",
+              "lessThan": "a83e82b0ec3ae523028e24813f23f18b43e8fc1c",
+              "status": "affected",
+              "versionType": "git"
             }
           ]
         },
@@ -834749,6 +834924,38 @@
           "vendor": "linux",
           "product": "linux",
           "versions": [
+            {
+              "version": "2.6.12",
+              "status": "affected"
+            },
+            {
+              "version": "7.1",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "2.6.12",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.1.191",
+              "lessThanOrEqual": "6.1.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.6.160",
+              "lessThanOrEqual": "6.6.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.9",
+              "lessThan": "7.1",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
             {
               "version": "7.2.4",
               "lessThanOrEqual": "7.2.*",
@@ -873313,6 +873520,18 @@
           "versions": [
             {
               "version": "857b46027d6f91150797295752581b7155b9d0e1",
+              "lessThan": "c612a3696f1956d0e701d84eff206441f8531ffa",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "857b46027d6f91150797295752581b7155b9d0e1",
+              "lessThan": "e3bc65b900fa1ed8df8d37ec3e8b6dca681ea972",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "857b46027d6f91150797295752581b7155b9d0e1",
               "lessThan": "74d9fa9e0d2747d998ef3e63594ce828e71c81ef",
               "status": "affected",
               "versionType": "git"
@@ -873348,6 +873567,18 @@
             {
               "version": "0",
               "lessThan": "5.3",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.10.276",
+              "lessThanOrEqual": "5.10.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "5.15.227",
+              "lessThanOrEqual": "5.15.*",
               "status": "unaffected",
               "versionType": "semver"
             },
