@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:53:44+00:00",
+  "generated_at": "2026-12-03T18:03:28+00:00",
   "vendor": "vmware",
   "count": 83,
   "items": [
@@ -568,7 +568,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.00837,
+      "probability_score": 0.0083,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -2682,7 +2682,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.00827,
+      "probability_score": 0.00834,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -2737,7 +2737,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.0071,
+      "probability_score": 0.00716,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

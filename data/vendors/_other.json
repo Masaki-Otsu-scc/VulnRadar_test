@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:53:44+00:00",
+  "generated_at": "2026-12-03T18:03:28+00:00",
   "vendor": "_other",
   "count": 987,
   "items": [
@@ -1480,7 +1480,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.41714,
+      "probability_score": 0.43259,
       "kev": {
         "cveID": "CVE-2026-0300",
         "vendorProject": "Palo Alto Networks",
@@ -7194,7 +7194,7 @@
         "vendor:google llc"
       ],
       "active_threat": false,
-      "probability_score": 0.01613,
+      "probability_score": 0.016,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -14277,7 +14277,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.35679,
+      "probability_score": 0.33374,
       "kev": {
         "cveID": "CVE-2025-21042",
         "vendorProject": "Samsung",
@@ -14326,7 +14326,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02216,
+      "probability_score": 0.02047,
       "kev": {
         "cveID": "CVE-2025-21043",
         "vendorProject": "Samsung",
@@ -19379,7 +19379,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.9746,
+      "probability_score": 0.9754,
       "kev": {
         "cveID": "CVE-2022-42475",
         "vendorProject": "Fortinet",
@@ -25567,7 +25567,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.05015,
+      "probability_score": 0.04974,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -25745,7 +25745,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00283,
+      "probability_score": 0.00281,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -41887,7 +41887,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02089,
+      "probability_score": 0.02571,
       "kev": {
         "cveID": "CVE-2023-6448",
         "vendorProject": "Unitronics",
@@ -43970,7 +43970,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06452,
+      "probability_score": 0.5532,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
@@ -46888,7 +46888,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.54836,
+      "probability_score": 0.93667,
       "kev": {
         "cveID": "CVE-2025-25181",
         "vendorProject": "Advantive",
@@ -49674,7 +49674,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.3119,
+      "probability_score": 0.69162,
       "kev": {
         "cveID": "CVE-2026-55255",
         "vendorProject": "Langflow",
@@ -49825,7 +49825,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.12152,
+      "probability_score": 0.53363,
       "kev": {
         "cveID": "CVE-2025-48927",
         "vendorProject": "TeleMessage",
@@ -56666,7 +56666,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13979,
+      "probability_score": 0.14544,
       "kev": {
         "cveID": "CVE-2026-132165",
         "vendorProject": "Drupal",
@@ -57235,7 +57235,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.6275,
+      "probability_score": 0.62874,
       "kev": {
         "cveID": "CVE-2026-133968",
         "vendorProject": "Project MONAI",
@@ -60047,7 +60047,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0109,
+      "probability_score": 0.13541,
       "kev": {
         "cveID": "CVE-2026-59822",
         "vendorProject": "BerriAI",
