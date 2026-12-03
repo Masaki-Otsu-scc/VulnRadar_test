@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:37:50+00:00",
+  "generated_at": "2026-12-03T00:53:44+00:00",
   "vendor": "red_hat",
   "count": 238,
   "items": [
@@ -83507,7 +83507,7 @@
           "CWE-862"
         ],
         "cpe_count": 0,
-        "reference_count": 4
+        "reference_count": 6
       }
     },
     {
